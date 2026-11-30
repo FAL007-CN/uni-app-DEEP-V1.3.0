@@ -294,6 +294,10 @@ DCloud 的离线打包（HBuilder-Integrate-AS）要两样东西：后台注册�
 把打进 APK 的页面提供出来。项目里没有任何 `plus.*` 调用，功能上不缺东西。
 
 > 为什么虚拟域名用 `http` 不用 `https`：后端接口是 `http`，页面若是 `https`，请求会被 WebView 当**混合内容**拦掉。
+>
+> 所以壳的 `AndroidManifest.xml` 里必须有两样东西：`INTERNET` 权限，和 `android:usesCleartextTraffic="true"`。
+> 少了任何一个，Android 9+ 上要么白屏、要么请求还没发出去就报一串
+> `网络异常：request system error`——那不是后端的问题，是系统把明文 HTTP 拦了。
 
 APK 里开了 WebView 调试：手机连电脑，Chrome 打开 `chrome://inspect` 就能看到页面、控制台报错和网络请求。
 
