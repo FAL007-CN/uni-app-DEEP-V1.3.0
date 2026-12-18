@@ -5,8 +5,8 @@
 **uni-app（Vue 3）写的「数字生活」实训 App —— 13 个页面、27 个接口、5 个 tab，外加一个真的会查后端的 AI 助手**
 
 [![uni-app](https://img.shields.io/badge/uni--app-Vue%203-42B883?style=flat-square)](https://uniapp.dcloud.net.cn/)
-[![Platform](https://img.shields.io/badge/platform-Android%206.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#)
-[![HBuilderX](https://img.shields.io/badge/HBuilderX-4.56-4B8BF5?style=flat-square)](https://www.dcloud.io/hbuilderx.html)
+[![Platform](https://img.shields.io/badge/platform-Android%2010.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#)
+[![HBuilderX](https://img.shields.io/badge/HBuilderX-5.39-4B8BF5?style=flat-square)](https://www.dcloud.io/hbuilderx.html)
 [![Version](https://img.shields.io/badge/version-1.3.0-informational?style=flat-square)](#)
 [![Source](https://img.shields.io/badge/download-7z%2016.1%20MB-orange?style=flat-square)](https://github.com/FAL007-CN/uni-app-DEEP-V1.3.0/raw/main/DEEP-uni-app-V1.3.0.7z)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
